@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+</head>
+<body>
+<div>
+    <h2>Student Profile</h2>
+    {% if student %}
+        <p><strong>Name:</strong> {{ student.name }}</p>
+        <p><strong>Roll No:</strong> {{ student.roll_no }}</p>
+        <p><strong>Department:</strong> {{ student.department }}</p>
+        <p><strong>Year:</strong> {{ student.year }}</p>
+        <p><strong>Email:</strong> {{ student.email }}</p>
+        <p><strong>Phone:</strong> {{ student.phone }}</p>
+        <p><strong>Address:</strong> {{ student.address }}</p>
+    {% else %}
+        <p>No student data available.</p>
+    {% endif %}
+</div>
+</body>
+</html>
